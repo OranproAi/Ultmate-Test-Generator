@@ -1,0 +1,7 @@
+interface:
+  display_name: "Test Case Generator"
+  short_description: "Generate test plans and cases from stories and PRs"
+  icon_small: "./assets/orangepro-icon-light.svg"
+  icon_large: "./assets/orangepro-icon-dark.png"
+  brand_color: "#FF4500"
+  default_prompt: "Use $test-case-generator to turn a user story and PR diff into a structured test plan and actionable test cases."
